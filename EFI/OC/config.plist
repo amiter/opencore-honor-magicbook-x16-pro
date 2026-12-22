@@ -229,7 +229,7 @@
                     <key>Count</key>
                     <integer>0</integer>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>Find</key>
                     <data>AAgBAQEAAAA=</data>
                     <key>Limit</key>
@@ -259,7 +259,7 @@
                     <key>Count</key>
                     <integer>0</integer>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>Find</key>
                     <data>AAgDCQEAAAA=</data>
                     <key>Limit</key>
@@ -289,7 +289,7 @@
                     <key>Count</key>
                     <integer>0</integer>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>Find</key>
                     <data>AAgFEQEAAAA=</data>
                     <key>Limit</key>
@@ -319,7 +319,7 @@
                     <key>Count</key>
                     <integer>0</integer>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>Find</key>
                     <data>AAgHGQEAAAA=</data>
                     <key>Limit</key>
@@ -519,7 +519,7 @@
                     <key>BundlePath</key>
                     <string>SimpleHDA.kext</string>
                     <key>Comment</key>
-                    <string>V1.0.1 | SimpleHDA 1.0.1</string>
+                    <string>V1.0.2 | SimpleHDA 1.0.1</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -557,7 +557,7 @@
                     <key>Comment</key>
                     <string>V1.0.4</string>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>ExecutablePath</key>
                     <string>Contents/MacOS/BrightnessKeys</string>
                     <key>MaxKernel</key>
@@ -573,7 +573,7 @@
                     <key>BundlePath</key>
                     <string>CpuTopologyRebuild.kext</string>
                     <key>Comment</key>
-                    <string>V2.0.2</string>
+                    <string>V2.0.4</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1023,7 +1023,7 @@
             <key>Emulate</key>
             <dict>
                 <key>Cpuid1Data</key>
-                <data>VQYKAAAAAAAAAAAAAAAAAA==</data>
+                <data>5QYHAAAAAAAAAAAAAAAAAA==</data>
                 <key>Cpuid1Mask</key>
                 <data>/////wAAAAAAAAAAAAAAAA==</data>
                 <key>DummyPowerManagement</key>
@@ -1199,7 +1199,7 @@
                 <key>PowerTimeoutKernelPanic</key>
                 <true/>
                 <key>ProvideCurrentCpuInfo</key>
-                <false/>
+                <true/>
                 <key>SetApfsTrimTimeout</key>
                 <integer>-1</integer>
                 <key>ThirdPartyDrives</key>
@@ -1259,21 +1259,21 @@
             <key>Debug</key>
             <dict>
                 <key>AppleDebug</key>
-                <true/>
+                <false/>
                 <key>ApplePanic</key>
                 <false/>
                 <key>DisableWatchDog</key>
-                <true/>
+                <false/>
                 <key>DisplayDelay</key>
                 <integer>0</integer>
                 <key>DisplayLevel</key>
-                <integer>2147483650</integer>
+                <integer>0</integer>
                 <key>LogModules</key>
                 <string>*</string>
                 <key>SysReport</key>
                 <true/>
                 <key>Target</key>
-                <integer>3</integer>
+                <integer>0</integer>
             </dict>
             <key>Entries</key>
             <array/>
@@ -1371,7 +1371,7 @@
                     <key>bluetoothInternalControllerInfo</key>
                     <data>AAAAAAAAAAAAAAAAAAA=</data>
                     <key>boot-args</key>
-                    <string>debug=0x100 keepsyms=1 -allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling</string>
+                    <string>-allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling ctrsmt=full</string>
                     <key>csr-active-config</key>
                     <data>AwgAAA==</data>
                     <key>prev-lang:kbd</key>
@@ -1444,8 +1444,10 @@
             <dict>
                 <key>AdviseFeatures</key>
                 <false/>
+                <key>DeviceColors</key>
+                <data></data>
                 <key>MLB</key>
-                <string>C021201304NP8PGCB</string>
+                <string>C02144500GUP8PGUE</string>
                 <key>MaxBIOSVersion</key>
                 <false/>
                 <key>ProcessorType</key>
@@ -1459,9 +1461,9 @@
                 <key>SystemProductName</key>
                 <string>MacBookPro16,2</string>
                 <key>SystemSerialNumber</key>
-                <string>C02FQ9ZMML7H</string>
+                <string>C02GMDYKML7H</string>
                 <key>SystemUUID</key>
-                <string>B8E43D07-C0C8-4979-9F9B-8274997120AC</string>
+                <string>7BACE783-ECBC-45D8-8889-AE60043B5D29</string>
             </dict>
             <key>UpdateDataHub</key>
             <true/>
@@ -1519,6 +1521,8 @@
                 <integer>1</integer>
                 <key>PointerSpeedMul</key>
                 <integer>1</integer>
+                <key>SimpleTextInputEx</key>
+                <string>Disabled</string>
             </dict>
             <key>Audio</key>
             <dict>
