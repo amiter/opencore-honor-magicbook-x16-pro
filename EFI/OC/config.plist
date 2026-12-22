@@ -1447,7 +1447,7 @@
                 <key>DeviceColors</key>
                 <data></data>
                 <key>MLB</key>
-                <string>C02144500GUP8PGUE</string>
+                <string>C021201304NP8PGCB</string>
                 <key>MaxBIOSVersion</key>
                 <false/>
                 <key>ProcessorType</key>
@@ -1461,9 +1461,9 @@
                 <key>SystemProductName</key>
                 <string>MacBookPro16,2</string>
                 <key>SystemSerialNumber</key>
-                <string>C02GMDYKML7H</string>
+                <string>C02FQ9ZMML7H</string>
                 <key>SystemUUID</key>
-                <string>7BACE783-ECBC-45D8-8889-AE60043B5D29</string>
+                <string>B8E43D07-C0C8-4979-9F9B-8274997120AC</string>
             </dict>
             <key>UpdateDataHub</key>
             <true/>
