@@ -29,7 +29,7 @@
 | 核显加速 | ✅ | WhateverXe 仿冒，Metal2正常，需要安装[WhateverXe Graphics](https://github.com/b00t0x/WhateverXe-Graphics/releases)|
 | 屏幕亮度调节 / 自动亮度 | ✅ | SMCLightSensor + SSDT-PNLF / ALS0 |
 | 声卡 / 内置扬声器 | ✅ | AppleALC|
-| Wi-Fi | ✅ | ForbiddenItlwm|
+| Wi-Fi | ✅ | ForbiddenItlwm 隔空投送可用|
 | 蓝牙 | ✅ | IntelBluetoothFirmware + BTLEAdvFixup + BlueToolFixup |
 | 电池电量显示 | ✅ | SMCBatteryManager |
 | 触摸板（多指手势） | ✅ | VoodooI2C + VoodooI2CHID |
