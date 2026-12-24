@@ -4,7 +4,7 @@
 ![macOS](https://img.shields.io/badge/macOS-Tahoe%2026.x-black)
 ![Platform](https://img.shields.io/badge/Platform-Intel%20Raptor%20Lake--H-green)
 
-本 EFI 基于Github开源项目整理调试。适用于 **荣耀 MagicBook X16 Pro（产品型号 BRN-G561）** 的 OpenCore 黑苹果 EFI，已在 **macOS Tahoe 26.7.3** 上实测可用。核显、Wi-Fi、蓝牙、声卡、亮度调节、电池、触摸板等日常功能均可正常工作，适合想在这台机器上体验 macOS 的朋友参考使用。
+本 EFI 基于Github开源项目整理调试。适用于 **荣耀 MagicBook X16 Pro（产品型号 BRN-G561）** 的 OpenCore 黑苹果 EFI，已在 **macOS Tahoe 26.7.5** 上实测可用。核显、Wi-Fi、蓝牙、声卡、亮度调节、电池、触摸板等日常功能均可正常工作，适合想在这台机器上体验 macOS 的朋友参考使用。
 
 > ⚠️ 黑苹果仅用于学习与交流，请遵守 macOS 软件许可协议，勿用于商业用途。
 
@@ -27,16 +27,17 @@
 | --- | --- | --- |
 | CPU 电源管理 / 变频 | ✅ | SSDT-PLUG-ALT + CpuTopologyRebuild（大小核拓扑优化） |
 | 核显加速 | ✅ | WhateverXe 仿冒，Metal2正常，需要安装[WhateverXe Graphics](https://github.com/b00t0x/WhateverXe-Graphics/releases)|
-| 屏幕亮度调节 / 自动亮度 | ✅ | BrightnessKeys + SMCLightSensor + SSDT-PNLF / ALS0 |
+| 屏幕亮度调节 / 自动亮度 | ✅ | SMCLightSensor + SSDT-PNLF / ALS0 |
 | 声卡 / 内置扬声器 | ✅ | AppleALC|
-| Wi-Fi | ✅ | AirportItlwm|
-| 蓝牙 | ✅ | IntelBluetoothFirmware + IntelBTPatcher + BlueToolFixup |
+| Wi-Fi | ✅ | ForbiddenItlwm|
+| 蓝牙 | ✅ | IntelBluetoothFirmware + BTLEAdvFixup + BlueToolFixup |
 | 电池电量显示 | ✅ | SMCBatteryManager |
 | 触摸板（多指手势） | ✅ | VoodooI2C + VoodooI2CHID |
 | 键盘 | ✅ | VoodooPS2Controller |
 | USB 端口 | ✅ | USBToolBox + UTBDefault 定制 |
 | NVMe 电源管理 | ✅ | NVMeFix |
-| 指纹识别 | ❌ | 硬件无 macOS 驱动，不可用 |
+| 指纹识别 | ❌ | 硬件无 macOS 驱动，不可用|
+| 合盖唤醒     | ❌    | 点击睡眠和超时睡眠唤醒是正常的，合盖后再打开无法唤醒|
 
 
 ## 截图
